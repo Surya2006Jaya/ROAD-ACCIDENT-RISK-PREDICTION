@@ -1,0 +1,12 @@
+# Backend ignores
+backend/venv/
+backend/__pycache__/
+backend/history.db
+
+# Virtual environments
+venv/
+env/
+.env
+
+# MacOS
+.DS_Store
